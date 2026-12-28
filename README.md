@@ -1,3 +1,5 @@
+![ESign source decoder — Browser tools   /   Source lists](guide.svg)
+
 # esign-source-decoder
 
 > Decode ESign `source[…]` share blobs into plain URLs in the browser, and import each one into SideStore or AltStore with a single tap.
@@ -14,6 +16,15 @@ A single static HTML page (`index.html`) that takes an ESign source-list export 
 No build step, no backend, no dependencies. The page runs offline after first load.
 
 ---
+
+## Choose the input format
+
+| What you have | Where to start | What to check |
+| --- | --- | --- |
+| A shared `source[…]` string | [Decode the list](#usage) | Review each host before opening a URL. |
+| An ESign JSON document | Expand section 3 of [the page](index.html) and paste the JSON | Compare bundle IDs and version counts with the original. |
+
+Use [local mode](#running-locally) with pasted data to avoid fetching a remote list. Treat URLs with personal query parameters as private. Decoding a link says nothing about the publisher or the software it points to.
 
 ## Contents
 
