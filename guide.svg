@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 212" role="img" aria-labelledby="t">
+<title id="t">ESign source decoder • Browser tools   /   Source lists</title>
+<defs><linearGradient id="g"><stop stop-color="#10172b"/><stop offset="1" stop-color="#1b2940"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#7dd3fc" opacity=".3"/></pattern></defs>
+<rect width="1080" height="212" rx="20" fill="url(#g)"/><path fill="url(#grid)" d="M660 0h400v212H660z"/>
+<g font-family="Arial, sans-serif"><text x="46" y="55" fill="#7dd3fc" font-size="17" font-weight="700" letter-spacing="3">BROWSER TOOLS   /   SOURCE LISTS</text>
+<text x="43" y="131" fill="#f6f9ff" font-weight="700" font-size="48">ESign source decoder</text>
+<path d="M47 167h84m10 0h12" stroke="#7dd3fc" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="translate(800 35)" fill="#152239" stroke="#7dd3fc" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M50 31 9 71l41 40M143 31l41 40-41 40M111 16 78 127"/></g></svg>
